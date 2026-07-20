@@ -152,7 +152,9 @@ function App() {
         <section className="list-section">
           <div className="list-header">
             <h2>Saved URLs</h2>
-            <button type="button" onClick={fetchUrls}>Refresh</button>
+            <button type="button" onClick={fetchUrls}>
+              Refresh
+            </button>
           </div>
           <div className="url-list">
             {urls.length === 0 ? (
