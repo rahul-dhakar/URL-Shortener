@@ -1,31 +1,21 @@
-# ==========================
 # Python Backend
-# ==========================
 backend/myenv/
 backend/__pycache__/
 backend/*.py[cod]
 backend/*.db
 backend/.env
 
-# ==========================
 # React Frontend
-# ==========================
 frontend/node_modules/
 frontend/build/
 frontend/.env
 
-# ==========================
 # VS Code
-# ==========================
 .vscode/
 
-# ==========================
 # IDE files
-# ==========================
 .idea/
 
-# ==========================
 # OS files
-# ==========================
 .DS_Store
 Thumbs.db

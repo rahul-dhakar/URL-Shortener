@@ -59,7 +59,6 @@ This project demonstrates:
 
 - Custom short URLs
 - QR code generation
-- Click analytics and tracking
 - User authentication
 - URL expiration support
 - Admin dashboard
